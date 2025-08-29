@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "701997402065",
+    "firebase_url": "https://e-book-96eb7-default-rtdb.firebaseio.com",
+    "project_id": "e-book-96eb7",
+    "storage_bucket": "e-book-96eb7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701997402065:android:11652ad6320a7a24da42f0",
+        "android_client_info": {
+          "package_name": "com.example.e_commerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo012Z1gpxbrdbhxdwjDiOkQMzj0b8UTc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
